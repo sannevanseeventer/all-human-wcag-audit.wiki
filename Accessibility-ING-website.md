@@ -21,7 +21,16 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <br>
 <b>Oplossing:</b> Een eenvoudige oplossing voor dit probleem is om alt toe te voegen aan je html, zie voorbeeld:
 -- nog even nagaan hoe je code erin krijg: img src="img.jpg" alt="Vrouw op telefoon"
-
+<br>
+<br>
+2. Links do not have a discernible name.
+<br>
+<br>
+<b>Betekenis:</b> De links hebben geen herkenbare namen en kunnen zo niet begrepen worden of voorgelezen worden door screen readers. 
+<br>
+<br>
+<b>Oplossing:</b> Zorg ervoor dat alle link tekst zichtbaar en toegankelijk is voor screen readers. Gebruik aria-label, zie voorbeeld:
+-- code??  <a href="help.html" aria-label="Opties om hulp te krijgen">Krijg hulp</a>
 
 
 
