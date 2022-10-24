@@ -23,7 +23,7 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 -- nog even nagaan hoe je code erin krijg: img src="img.jpg" alt="Vrouw op telefoon"
 <br>
 <br>
-2. Links do not have a discernible name.
+<img width="243" alt="Schermafbeelding 2022-10-24 om 12 08 27" src="https://user-images.githubusercontent.com/112857444/197502777-53ed94e2-82b1-4517-a948-18a1ba0fdfc9.png">
 <br>
 <br>
 <b>Betekenis:</b> De links hebben geen herkenbare namen en kunnen zo niet begrepen worden of voorgelezen worden door screen readers. 
