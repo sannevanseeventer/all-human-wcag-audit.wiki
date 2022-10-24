@@ -20,7 +20,7 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <br>
 <br>
 <b>Oplossing:</b> Een eenvoudige oplossing voor dit probleem is om alt toe te voegen aan je html, zie voorbeeld:
-'html<img src="img.jpg" alt="Vrouw op telefoon">'
+html::<img src="img.jpg" alt="Vrouw op telefoon">::
 
 
 
