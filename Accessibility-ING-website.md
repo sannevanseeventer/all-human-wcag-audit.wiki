@@ -13,7 +13,9 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <br>
 
 <h3>Names and Labels</h3>
-1. Image elements do not have [alt] attributes. 
+<br>
+<br>
+<img width="291" alt="Schermafbeelding 2022-10-24 om 12 06 38" src="https://user-images.githubusercontent.com/112857444/197502493-ad622d7a-b5a0-4c72-a3e9-6c9981f59976.png">
 <br>
 <br>
 <b>Betekenis:</b> Afbeeldingen op de ING site hebben geen alt attribuut. Alt is ervoor bedoeld om zoveel mogelijk informatie te geven aan mensen  die slechtziend zijn of zelfs blind en bijvoorbeeld een screenreader gebruiken. Alt tekst moet het doel en de betekenis duidelijk omschrijven.
