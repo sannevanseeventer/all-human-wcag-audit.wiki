@@ -30,7 +30,7 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <br>
 <br>
 <b>Oplossing:</b> Zorg ervoor dat alle link tekst zichtbaar en toegankelijk is voor screen readers. Gebruik aria-label, zie voorbeeld:
--- code??  <a href="help.html" aria-label="Opties om hulp te krijgen">Krijg hulp</a>
+-- code??  a href="help.html" aria-label="Opties om hulp te krijgen">Krijg hulp
 
 
 
