@@ -13,7 +13,6 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <br>
 
 <h3>Namen en labels</h3>
-<br>
 1. Image elements do not have [alt] attributes
 <br>
 <br>
