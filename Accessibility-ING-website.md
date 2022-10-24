@@ -8,7 +8,7 @@
 <br>
 
 <h2> Problemen, betekenis en oplossingen </h2>
-Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de ING website op accessibility nog niet heel goed scoort, terwijl je dat wel zou verwachten van een bankieren website. Hieronder documenteer ik de problemen die naar voren zijn gekomen, wat de problemen precies in houden en hoe het eventueel op te lossen is.  
+Uit de Lighthouse test is een percentage van 86% gekomen. Dat betekent dat de ING website op accessibility nog niet heel goed scoort, terwijl je dat wel zou verwachten van een bankieren website. Hieronder documenteer ik de problemen die naar voren zijn gekomen, wat de problemen precies in houden en hoe het eventueel op te lossen is.  
 <br>
 <br>
 
