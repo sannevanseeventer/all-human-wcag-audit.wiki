@@ -17,8 +17,9 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <br>
 <b>Betekenis:</b> Afbeeldingen op de ING site hebben geen alt attribuut. Alt is ervoor bedoeld om zoveel mogelijk informatie te geven aan mensen  die slechtziend zijn of zelfs blind en bijvoorbeeld een screenreader gebruiken. Alt tekst moet het doel en de betekenis duidelijk omschrijven.
 <br>
+<br>
 <b>Oplossing:</b> Een eenvoudige oplossing voor dit probleem is om alt toe te voegen aan je html, zie voorbeeld:
-`<img src="img.jpg" alt="Vrouw op telefoon">`
+<img src="img.jpg" alt="Vrouw op telefoon">
 
 
 
