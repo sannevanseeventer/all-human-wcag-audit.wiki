@@ -31,6 +31,21 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <br>
 <b>Oplossing:</b> Zorg ervoor dat alle link tekst zichtbaar en toegankelijk is voor screen readers. Gebruik aria-label, zie voorbeeld:
 -- code??  a href="help.html" aria-label="Opties om hulp te krijgen">Krijg hulp
+<br>
+<br>
+
+<h3>Contrast</h3>
+1. Background and foreground colors do not have a sufficient contrast ratio.
+<br>
+<br>
+<b>Betekenis:</b> Het contrast tussen de achtergrond en de tekst is niet voldoende. Laag contrast tekst is erg moeilijk en soms onmogelijk te lezen voor sommige gebruikers. 
+<br>
+<br>
+<b>Oplossing:</b> Zorg ervoor dat het contrast tussen de achtergrond en de voorgrond (tekst) groot is en goed te lezen. zie voorbeeld: 
+'''css background-color: #000;
+color: #FFF;
+<br>
+<br>
 
 
 
