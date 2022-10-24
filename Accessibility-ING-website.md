@@ -12,9 +12,9 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <br>
 <br>
 
-<h3>Names and Labels</h3>
+<h3>Namen en labels</h3>
 <br>
-1.Image elements do not have [alt] attributes
+1. Image elements do not have [alt] attributes
 <br>
 <br>
 <b>Betekenis:</b> Afbeeldingen op de ING site hebben geen alt attribuut. Alt is ervoor bedoeld om zoveel mogelijk informatie te geven aan mensen  die slechtziend zijn of zelfs blind en bijvoorbeeld een screenreader gebruiken. Alt tekst moet het doel en de betekenis duidelijk omschrijven.
@@ -46,6 +46,17 @@ Uit de Lighthouse test is een percentage van 86% uitgekomen. Dat betekent dat de
 <b>Oplossing:</b> Zorg ervoor dat het contrast tussen de achtergrond en de voorgrond (tekst) groot is en goed te lezen. zie voorbeeld: 
 '''css background-color: #000;
 color: #FFF;
+<br>
+<br>
+<br>
+<h3>Navigatie</h3>
+1. Heading elements are not in a sequentially-descending order.
+<br>
+<br>
+<b>Betekenis:</b> De titels staan niet in de juiste semantische volgorde. Dat is voor een screen reader lastig te begrijpen.  
+<br>
+<br>
+<b>Oplossing:</b> Zorg dat alle koppen zijn gemarkeerd met h1 tot en met h6 en dat deze in de goede volgorde staan. Het niveau na een h1-element moet bijvoorbeeld een h2-element zijn en geen h3-element.
 <br>
 <br>
 
