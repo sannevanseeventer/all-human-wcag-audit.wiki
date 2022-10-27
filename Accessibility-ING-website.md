@@ -7,7 +7,7 @@
 <br>
 <br>
 
-<h2> Problemen, betekenis en oplossingen </h2>
+<h2> Automatische test </h2>
 Uit de Lighthouse test is een percentage van 86% gekomen. Dat betekent dat de ING website op accessibility nog niet heel goed scoort, terwijl je dat wel zou verwachten van een bankieren website. Hieronder documenteer ik de problemen die naar voren zijn gekomen, wat de problemen precies in houden en hoe het eventueel op te lossen is.  
 <br>
 <br>
@@ -81,7 +81,7 @@ color: #FFF;
 <br>
 <br>
 <br>
-<i>4. Interactive elements indicate their purpose and state</i>
+<i>3. Interactive elements indicate their purpose and state</i>
 <br>
 <br>
 <b>Betekenis:</b> Alle interactieve elementen moeten hun status aangeven en te onderscheiden zijn van niet-interactieve elementen.
@@ -91,7 +91,7 @@ color: #FFF;
 <br>
 <br>
 <br>
-<i>5. The user's focus is directed to new content added to the page</i>
+<i>4. The user's focus is directed to new content added to the page</i>
 <br>
 <br>
 <b>Betekenis:</b> De gebruiker wordt gelijk naar de nieuwste content op de pagina geleidt. 
@@ -101,7 +101,7 @@ color: #FFF;
 <br>
 <br>
 <br>
-<i>6. User focus is not accidentally trapped in a region</i>
+<i>5. User focus is not accidentally trapped in a region</i>
 <br>
 <br>
 <b>Betekenis:</b> De gebruiker kan alle pagina's bereiken, vooruit en achteruit. 
@@ -111,7 +111,7 @@ color: #FFF;
 <br>
 <br>
 <br>
-<i>7. Custom controls have associated labels</i>
+<i>6. Custom controls have associated labels</i>
 <br>
 <br>
 <b>Betekenis:</b> Aangepaste elementen hebben bijpassende labels.
@@ -180,7 +180,7 @@ color: #FFF;
 <br>
 <br>
 <br>
-<i>4. The flow of information should make sense./i>
+<i>4. The flow of information should make sense.</i>
 <br>
 <br>
 <b>Uitkomst:</b> De volgorde en flow van de website is goed en de informatie wordt netjes van links naar recht en van onder naar boven benoemd. 
