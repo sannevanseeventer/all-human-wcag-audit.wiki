@@ -58,6 +58,29 @@ color: #FFF;
 <b>Oplossing:</b> Zorg dat alle koppen zijn gemarkeerd met h1 tot en met h6 en dat deze in de goede volgorde staan. Het niveau na een h1-element moet bijvoorbeeld een h2-element zijn en geen h3-element.
 <br>
 <br>
-
+<br>
+<h2>Additional items to manually check</h2>
+<br>
+<br>
+<i>1. The page has a logical tab order</i>
+<br>
+<br>
+<b>Betekenis:</b> Sommige gebruikers gebruiken het toetsenbord om door een site te gaan. Hierbij is het bijvoorbeeld handig om een duidelijke outline te hebben om de links waar je op dat moment bent. 
+<br>
+<br>
+<b>Verbeteringen:</b> De ING website gebruikt twee kleuren outline. Dit is verwarrend. Het beste is om één kleur te gebruiken. Ook is de tabvolgorde niet heel erg logisch. In de navigatie worden bijvoorbeeld de eerste menu-items overgeslagen. 
+<br>
+<br>
+<br>
+<i>2. Interactive controls are keyboard focusable</i>
+<br>
+<br>
+<b>Betekenis:</b> Alle interactieve elementen zijn met de tabs te bereiken.
+<br>
+<br>
+<b>Verbeteringen:</b> Alle interactieve elementen op de ING website zijn te bereiken, zoals knoppen en links. De volgorde is alleen niet logisch en verwarrend. Je kan dit oplossen met een tabindex in de code. 
+<br>
+<br>
+<br>
 
 
