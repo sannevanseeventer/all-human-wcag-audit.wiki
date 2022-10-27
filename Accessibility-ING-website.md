@@ -60,8 +60,6 @@ color: #FFF;
 <br>
 <br>
 <h2>Handmatige test/Keyboard</h2>
-<br>
-<br>
 <i>1. The page has a logical tab order</i>
 <br>
 <br>
