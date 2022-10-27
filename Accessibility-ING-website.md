@@ -59,7 +59,7 @@ color: #FFF;
 <br>
 <br>
 <br>
-<h2>Additional items to manually check</h2>
+<h2>Handmatige test</h2>
 <br>
 <br>
 <i>1. The page has a logical tab order</i>
@@ -82,5 +82,81 @@ color: #FFF;
 <br>
 <br>
 <br>
-
+<i>4. Interactive elements indicate their purpose and state</i>
+<br>
+<br>
+<b>Betekenis:</b> Alle interactieve elementen moeten hun status aangeven en te onderscheiden zijn van niet-interactieve elementen.
+<br>
+<br>
+<b>Verbeteringen:</b> Bij de ING website is dit soms wel en soms niet het geval. Bij de zoekbalk zie je bijvoorbeeld geen gekleurde rand eromheen en is het niet duidelijk dat je bij het zoekveld staat. 
+<br>
+<br>
+<br>
+<i>5. The user's focus is directed to new content added to the page</i>
+<br>
+<br>
+<b>Betekenis:</b> De gebruiker wordt gelijk naar de nieuwste content op de pagina geleidt. 
+<br>
+<br>
+<b>Verbeteringen:</b> Bij de ING website is dit niet het geval. Je moet eerst door andere elementen komen om bij de nieuwste content te komen. je kan dit oplossen met een tabindex van -1. 
+<br>
+<br>
+<br>
+<i>6. User focus is not accidentally trapped in a region</i>
+<br>
+<br>
+<b>Betekenis:</b> De gebruiker kan alle pagina's bereiken, vooruit en achteruit. 
+<br>
+<br>
+<b>Verbeteringen:</b> Bij de ING website is dit niet het geval. Er worden 2 elementen in het menu overgeslagen. 
+<br>
+<br>
+<br>
+<i>7. Custom controls have associated labels</i>
+<br>
+<br>
+<b>Betekenis:</b> Aangepaste elementen hebben bijpassende labels.
+<br>
+<br>
+<b>Verbeteringen:</b> Bij de ING website is soms niet het geval. Je kan dit oplossen door aria-label toe te voegen aan de html.   
+<br>
+<br>
+<br>
+<i>7. Custom controls have ARIA roles</i>
+<br>
+<br>
+<b>Betekenis:</b> Zorg ervoor dat alle klikbare elementen een rol en aria-kenmerk hebben. 
+<br>
+<br>
+<b>Verbeteringen:</b>  De ING heeft dit goed gedaan en alle Aria attributen hebben een bijpassende rol.  
+<br>
+<br>
+<br>
+<i>8. Visual order on the page follows DOM order</i>
+<br>
+<br>
+<b>Betekenis:</b> De volgorde volgt de DOM volgorde (Document Object Model). Dit houdt in dat de pagina een logische boomstructuur heeft. Elke tak van de boom eindigt in een knooppunt en elk knooppunt heeft weer andere elementen. 
+<br>
+<br>
+<b>Verbeteringen:</b>  De ING heeft dit ook goed gedaan, alleen de knoppen in het dropdown menu zijn niet zichtbaar te bereiken. 
+<br>
+<br>
+<i>9. Offscreen content is hidden from assistive technology</i>
+<br>
+<br>
+<b>Betekenis:</b> Informatie wat niet op de pagina staat maar wel aanwezig is in bijvoorbeeld een drop-down menu is veborgen.
+<br>
+<br>
+<b>Verbeteringen:</b>  De ING heeft dit goed gedaan en de informatie die verborgen moet zijn is verborgen en wordt niet opgenoemd. 
+<br>
+<br>
+<i>10. HTML5 landmark elements are used to improve navigation</i>
+<br>
+<br>
+<b>Betekenis:</b> HTML5-elementen zoals main, nav en side fungeren als oriëntatiepunt op de pagina waarnaar schermlezers en andere ondersteunende technologieën kunnen springen. 
+<br>
+<br>
+<b>Verbeteringen:</b>  De ING heeft dit goed gedaan. Met de keyboard functie ga je netjes van boven naar onder. Beginnend bij de nav, main en footer. 
+<br>
+<br>
 
