@@ -59,7 +59,8 @@ color: #FFF;
 <br>
 <br>
 <br>
-<h2>Handmatige test/Keyboard</h2>
+<h2>Handmatige test</h2>
+<h3>Keyboard</h3>
 <i>1. The page has a logical tab order</i>
 <br>
 <br>
@@ -157,8 +158,7 @@ color: #FFF;
 <b>Verbeteringen:</b>  De ING heeft dit goed gedaan. Met de keyboard functie ga je netjes van boven naar onder. Beginnend bij de nav, main en footer. 
 <br>
 <br>
-<br>
-<h2>Screenreader test</h2>
+<h3>Screen reader</h3>
 
 
 
