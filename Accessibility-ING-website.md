@@ -159,6 +159,78 @@ color: #FFF;
 <br>
 <br>
 <h3>Screen reader</h3>
-
-
-
+<i>1. Check all images for proper alt text.</i>
+<br>
+<br>
+<b>Uitkomst:</b> De ING website heeft geen alt tekst bij de afbeeldingen en de afbeeldingen worden ook niet omschreven. Wel is er een uitzondering voor afbeeldingen die meer voor presentatie op de website zijn dan echt met inhoudelijke informatie. In dit geval zijn naar mijn mening de afbeeldingen op de ING website niet per se van belang om te worden omschreven met de screen reader. 
+<br>
+<br>
+<br>
+<i>2. Check all controls for a label.</i>
+<br>
+<br>
+<b>Uitkomst:</b> De ING website gebruikt soms wel en soms geen aria-label. Soms worden onderdelen van de webpagina duidelijker benoemd voor blinden die het scherm niet zien en daardoor is het best overzichtelijk. 
+<br>
+<br>
+<br>
+<i>3. Check all custom controls for an appropriate role and any required ARIA attributes that confer their state.</i>
+<br>
+<br>
+<b>Uitkomst:</b> De ING website heeft voor buttons die eigenlijk geen buttons zijn vaak het woord 'link'. Hierdoor is het ook duidelijk dat dit een klikbare knop is. 
+<br>
+<br>
+<br>
+<i>4. The flow of information should make sense./i>
+<br>
+<br>
+<b>Uitkomst:</b> De volgorde en flow van de website is goed en de informatie wordt netjes van links naar recht en van onder naar boven benoemd. 
+<br>
+<br>
+<br>
+<i>5. Aim to support a screen reader’s navigation to all content on the page.</i>
+<br>
+<br>
+<b>Uitkomst:</b> Er is geen informatie permanent verborgen en alles wordt duidelijk benoemd. Bij de keyboard test bleek dit anders, maar bij de screen reader test is de navigatie erg duidelijk en hoor je precies welke link welke actie is. 
+<br>
+<br>
+<br>
+Ik ben verrast dat de ING website best goed te begrijpen is door het gebruik van een screen reader. Ik heb dit zelf nog nooit gedaan en kom er nu achter dat het echt wel ontzettend moeilijk kan zijn voor mensen met een beperking om te surfen op het web.
+<br>
+<br>
+<h3>Interactieve elementen</h3>
+<i> 1. Interactive elements, like links and buttons, should be distinguishable from non-interactive elements.</i>
+<br>
+<br>
+<b>Uitkomst:</b> Dit doet de ING ook goed. Als eerste wordt gelijk benoemd of het een zoekveld, knop of link is. 
+<br>
+<br>
+<br>
+<i> 2. Interactive elements, like links and buttons, should be distinguishable from non-interactive elements.</i>
+<br>
+<br>
+<b>Uitkomst:</b> Hovers worden niet benoemd bij de ING website en als ik mijn muis gebruik tijdens de screen reader werkt dit niet.  
+<br>
+<br>
+<br>
+<h3>Headings & Landmarks</h3>
+<i> 1. Make proper use of h1-h6 hierarchy.</i>
+<br>
+<br>
+<b>Uitkomst:</b> Dit doet de ING goed. Er is een duidelijke hiërarchie tussen de headings, titels en koppen. Hierdoor is het informatie duidelijk. 
+<br>
+<br>
+<br>
+<i> 2. Use landmark elements and roles so users can bypass repetitive content.</i>
+<br>
+<br>
+<b>Uitkomst:</b> De structuur van de ING pagina is oke, maar er wordt niet duidelijk dat je kan springen naar andere elementen zoals nav, main, footer. Je moet langs alle eerste links of interactieve knoppen wil je verder komen op de site. 
+<br>
+<br>
+<br>
+<i> 3. Avoid role="application" unless you have prior experience working with it.</i>
+<br>
+<br>
+<b>Uitkomst:</b> ING heeft deze optie in het begin, je kan kiezen of je dit wel of niet doet.
+<br>
+<br>
+<br>
