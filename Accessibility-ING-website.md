@@ -216,7 +216,7 @@ Ik ben verrast dat de ING website best goed te begrijpen is door het gebruik van
 <i> 1. Make proper use of h1-h6 hierarchy.</i>
 <br>
 <br>
-<b>Uitkomst:</b> Dit doet de ING goed. Er is een duidelijke hiërarchie tussen de headings, titels en koppen. Hierdoor is het informatie duidelijk. 
+<b>Uitkomst:</b> Dit doet de ING goed. Er is een duidelijke hiërarchie tussen de headings, titels en koppen. Hierdoor is de informatie duidelijk. 
 <br>
 <br>
 <br>
